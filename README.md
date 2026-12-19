@@ -2,6 +2,10 @@
 
 Low-cost continuous patient monitoring headband. ~$30 BOM.
 
+![Layout of the VIGIL v1.0 flex PCB](hardware/kicad/VIGIL_v1.0_layout.svg)
+
+<sub>Board layout, generated from the KiCad project in `hardware/kicad/`.</sub>
+
 ## What It Does
 
 Monitors 4 vital signs simultaneously from a single flex PCB worn on the forehead:
